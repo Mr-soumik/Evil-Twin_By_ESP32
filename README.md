@@ -61,7 +61,7 @@ The project leverages **HTML**, **CSS**, and **JavaScript** to build a custom fr
 
 ## 🚀 **Features**
 - 🛑 **Deauthentication Attack**: Disconnects devices from their current WiFi network.
-- 🌐 **Captive Portal**: A fake login page where users unknowingly enter their WiFi credentials.
+- 🌐 **Captive Portal**: A fake login page where users unknowingly enter their WiFi credentials.passward (deauther)
 - 🎨 **Custom Frontend**: Built using **HTML**, **CSS**, and **JavaScript** for user interaction.
 - 📡 **ESP32 Integration**: WiFi hacking on a powerful yet affordable ESP32 module.
 
